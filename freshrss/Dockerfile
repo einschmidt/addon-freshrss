@@ -13,7 +13,7 @@ RUN \
     set -eux \
     \
     && apk add --no-cache --virtual .build-dependencies \
-        git=2.54.1-r0 \
+        git=2.56.1-r0 \
     \
     && apk add --no-cache \
         tzdata=2026f-r0 \
